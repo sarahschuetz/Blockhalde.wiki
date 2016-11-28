@@ -1,2 +1,2 @@
-´For rendering and interacting with the GUI we use the LibGDX scene graph Scene2d. For a introduction check out the libgdx wiki: 
+For rendering and interacting with the GUI we use the libgdx scene graph Scene2d. For a introduction check out the libgdx wiki: 
 [https://github.com/libgdx/libgdx/wiki/Scene2d](https://github.com/libgdx/libgdx/wiki/Scene2d)
