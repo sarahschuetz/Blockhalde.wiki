@@ -37,7 +37,7 @@ Meant to be modified manually.
 ```
 
 ## Item Types
-Example of the json file defining all the item types. It defines all available item types and holds all static information like the stack height or image file.
+Example of the json file defining all the item types. It defines all available item types and holds all static information like the maximum stack height or image file.
 Meant to be modified manually.
 
 ```json
