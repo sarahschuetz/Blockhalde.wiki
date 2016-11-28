@@ -34,3 +34,35 @@ Meant to be modified manually.
 		}
 	}
 }`
+
+## Item Types
+Example of the json file defining all the item types. It defines all available item types and holds all static information like the stack height or image file.
+Meant to be modified manually.
+
+`{
+	"itemtypes" : {
+		"type" : {
+			"typeID": "stoneblock",
+			"category": "block",
+			"name": "Stone Block",
+			"maxStackHeight":64,
+			"image": "items/stoneblock.png",
+		},
+
+		"type" : {
+			"typeID": "woodblock",
+			"name": "Wood Block",
+			"category": "block",
+			"maxStackHeight":64,
+			"image": "items/woodblock.png",
+		},
+
+		"type" : {
+			"typeID": "lasergun",
+			"name": "Laser Gun",
+			"category": "tool",
+			"maxStackHeight":64,
+			"image": "items/lasergun.png",
+		}
+	}
+}`
