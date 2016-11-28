@@ -79,7 +79,6 @@ Only meant to be created programmatically for saving and loading.
 	"inventory" : {
 		"items" : {
 			"item" : {
-				// item id has to be generated
 				"pos" : [1,2],
 				"typeID" : "woodblock",
 				"amount" : 2
