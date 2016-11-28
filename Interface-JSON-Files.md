@@ -3,7 +3,7 @@
 Example of crafting json file defining the crafting receipts.
 Meant to be modified manually.
 
-`
+```json
 {
 	"crafting": {
 		"receipt": {
@@ -33,13 +33,15 @@ Meant to be modified manually.
 			"resultTypeID" : "lasergun"
 		}
 	}
-}`
+}
+```
 
 ## Item Types
 Example of the json file defining all the item types. It defines all available item types and holds all static information like the stack height or image file.
 Meant to be modified manually.
 
-`{
+```json
+{
 	"itemtypes" : {
 		"type" : {
 			"typeID": "stoneblock",
@@ -65,4 +67,5 @@ Meant to be modified manually.
 			"image": "items/lasergun.png",
 		}
 	}
-}`
+}
+```
