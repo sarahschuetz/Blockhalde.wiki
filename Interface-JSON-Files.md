@@ -9,11 +9,11 @@ Meant to be modified manually.
 		"receipt": {
 			"ingredients" : {
 				"stoneblock" : {
-				 	"pos": [0,1],
+				 	"pos": [0,0],
 				 	"amount": 1
 				 },
 				"woodblock" : {
-				 	"pos": [0,1],
+				 	"pos": [1,0],
 				 	"amount": 1
 				}
 			},
@@ -21,8 +21,8 @@ Meant to be modified manually.
 		},
 		"receipt": {
 			"ingredients" : {
-				"stoneblock" : {
-				 	"pos": [0,1],
+				"woodblock" : {
+				 	"pos": [0,0],
 				 	"amount": 1
 				 },
 				"woodblock" : {
@@ -30,7 +30,7 @@ Meant to be modified manually.
 				 	"amount": 1
 				}
 			},
-			"resultTypeID" : "lasergun"
+			"resultTypeID" : "woodplank"
 		}
 	}
 }
@@ -65,6 +65,25 @@ Meant to be modified manually.
 			"category": "tool",
 			"maxStackHeight":64,
 			"image": "items/lasergun.png",
+		}
+	}
+}
+```
+## Inventory
+The json representation of a players inventory.
+Only meant to be created programmatically for saving and loading.
+
+
+```json
+{
+	"inventory" : {
+		"items" : {
+			"item" : {
+				// item id has to be generated
+				"pos" : [1,2],
+				"typeID" : "woodblock",
+				"amount" : 2
+			}
 		}
 	}
 }
