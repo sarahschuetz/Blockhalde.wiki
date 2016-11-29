@@ -7,4 +7,4 @@ _Contribute, contribute, contribute!_
 
 ![Gold Nugget](https://raw.githubusercontent.com/sarahschuetz/Blockhalde/master/core/assets/util/icon_128.png)
 
-This is the Blockhalde gold nugget. It is the icon of Blockhalde and represents the high value of collaborative work and the shiny outcome of that.
+This is the Blockhalde gold nugget. It is the icon of Blockhalde and represents the high value of collaborative work and the shiny outcome of it.
