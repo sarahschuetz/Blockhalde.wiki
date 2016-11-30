@@ -5,34 +5,31 @@ Meant to be modified manually.
 
 ```json
 {
-	"crafting": {
-		"receipt": {
-			"ingredients" : {
-				"stoneblock" : {
-				 	"pos": [0,0],
-				 	"amount": 1
-				 },
-				"woodblock" : {
-				 	"pos": [1,0],
-				 	"amount": 1
-				}
+	"receipts": [{
+		"ingredients": {
+			"stoneblock": {
+				"pos": [0, 0],
+				"amount": 1
 			},
-			"resultTypeID" : "lasergun"
+			"woodblock": {
+				"pos": [1, 0],
+				"amount": 1
+			}
 		},
-		"receipt": {
-			"ingredients" : {
-				"woodblock" : {
-				 	"pos": [0,0],
-				 	"amount": 1
-				 },
-				"woodblock" : {
-				 	"pos": [0,1],
-				 	"amount": 1
-				}
+		"resultTypeID": "lasergun"
+	}, {
+		"ingredients": {
+			"woodblock": {
+				"pos": [0, 0],
+				"amount": 1
 			},
-			"resultTypeID" : "woodplank"
-		}
-	}
+			"woodblock": {
+				"pos": [0, 1],
+				"amount": 1
+			}
+		},
+		"resultTypeID": "woodplank"
+	}]
 }
 ```
 
