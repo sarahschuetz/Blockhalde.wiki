@@ -49,7 +49,7 @@ Meant to be modified manually.
 			"name": "Stone Block",
 			"maxStackHeight": 64,
 			"hasWear": false,
-			"image": "items/stoneblock.png",
+			"image": "items/stoneblock.png"
 		},
 
 		"type" : {
@@ -58,7 +58,7 @@ Meant to be modified manually.
 			"category": "block",
 			"maxStackHeight": 64,
 			"hasWear": false,
-			"image": "items/woodblock.png",
+			"image": "items/woodblock.png"
 		},
 
 		"type" : {
@@ -67,7 +67,7 @@ Meant to be modified manually.
 			"category": "tool",
 			"maxStackHeight": 1,
 			"hasWear": true,
-			"image": "items/lasergun.png",
+			"image": "items/lasergun.png"
 		}
 	}
 }
