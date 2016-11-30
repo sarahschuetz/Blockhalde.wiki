@@ -19,11 +19,13 @@ Meant to be modified manually.
 		"resultTypeID": "lasergun"
 	}, {
 		"ingredients": {
-			"woodblock": {
+			"1": {
+				"typeID": "woodblock",
 				"pos": [0, 0],
 				"amount": 1
 			},
-			"woodblock": {
+			"2": {
+				"typeID": "woodblock",
 				"pos": [0, 1],
 				"amount": 1
 			}
@@ -74,15 +76,18 @@ Only meant to be created programmatically for saving and loading.
 ```json
 {
 	"inventory": {
-		"items": [{
+		"items": [
+			{
 			"pos": [1, 2],
 			"typeID": "woodblock",
 			"stackHeight": 3
-		}, {
+			}, 
+			{
 			"pos": [0, 3],
 			"typeID": "lasergun",
 			"wear": 1.0
-		}]
+			}
+		]
 	}
 }
 ```
