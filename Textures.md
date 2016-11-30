@@ -1,255 +1,254 @@
-Textures can be retrieved from the TextureAtlas using the following String identifiers (without the file ending):
+The packed textures can be found in `Blockhalde-core/assets`, find the right texture via `atlas.findRegion("identifier")`.
+A blocktype can have 3 textures – top, bottom and side (example: grass). The `BlockType` enumeration defines the textures to use along with some essential block properties such as the sturdiness of the material.
 
-bedrock.png
-blocks.txt
-bookshelf.png
-brick.png
-cactus_bottom.png
-cactus_side.png
-cactus_top.png
-clay.png
-coal_block.png
-coal_ore.png
-coarse_dirt.png
-cobblestone.png
-cobblestone_mossy.png
-crafting_table_front.png
-crafting_table_side.png
-crafting_table_top.png
-diamond_block.png
-diamond_ore.png
-dirt.png
-dirt_podzol_side.png
-dirt_podzol_top.png
-door_acacia_lower.png
-door_acacia_upper.png
-door_birch_lower.png
-door_birch_upper.png
-door_dark_oak_lower.png
-door_dark_oak_upper.png
-door_iron_lower.png
-door_iron_upper.png
-door_jungle_lower.png
-door_jungle_upper.png
-door_spruce_lower.png
-door_spruce_upper.png
-door_wood_lower.png
-door_wood_upper.png
-emerald_block.png
-emerald_ore.png
-enchanting_table_bottom.png
-enchanting_table_side.png
-enchanting_table_top.png
-end_stone.png
-farmland_dry.png
-farmland_wet.png
-furnace_front_off.png
-furnace_front_on.png
-furnace_side.png
-furnace_top.png
-glass.png
-glass_black.png
-glass_blue.png
-glass_brown.png
-glass_cyan.png
-glass_gray.png
-glass_green.png
-glass_light_blue.png
-glass_lime.png
-glass_magenta.png
-glass_orange.png
-glass_pink.png
-glass_purple.png
-glass_red.png
-glass_silver.png
-glass_white.png
-glass_yellow.png
-glowstone.png
-gold_block.png
-gold_ore.png
-grass_side.png
-grass_side_overlay.png
-grass_side_snowed.png
-grass_top.png
-gravel.png
-hardened_clay.png
-hardened_clay_stained_black.png
-hardened_clay_stained_blue.png
-hardened_clay_stained_brown.png
-hardened_clay_stained_cyan.png
-hardened_clay_stained_gray.png
-hardened_clay_stained_green.png
-hardened_clay_stained_light_blue.png
-hardened_clay_stained_lime.png
-hardened_clay_stained_magenta.png
-hardened_clay_stained_orange.png
-hardened_clay_stained_pink.png
-hardened_clay_stained_purple.png
-hardened_clay_stained_red.png
-hardened_clay_stained_silver.png
-hardened_clay_stained_white.png
-hardened_clay_stained_yellow.png
-hay_block_side.png
-hay_block_top.png
-hopper_inside.png
-hopper_outside.png
-hopper_top.png
-ice.png
-ice_packed.png
-iron_block.png
-iron_ore.png
-iron_trapdoor.png
-ladder.png
-lapis_block.png
-lapis_ore.png
-leaves_acacia.png
-leaves_big_oak.png
-leaves_birch.png
-leaves_jungle.png
-leaves_oak.png
-leaves_spruce.png
-log_acacia.png
-log_acacia_top.png
-log_big_oak.png
-log_big_oak_top.png
-log_birch.png
-log_birch_top.png
-log_jungle.png
-log_jungle_top.png
-log_oak.png
-log_oak_top.png
-log_spruce.png
-log_spruce_top.png
-melon_side.png
-melon_stem_connected.png
-melon_stem_disconnected.png
-melon_top.png
-mob_spawner.png
-mushroom_block_inside.png
-mushroom_block_skin_brown.png
-mushroom_block_skin_red.png
-mushroom_block_skin_stem.png
-mushroom_brown.png
-mushroom_red.png
-mycelium_side.png
-mycelium_top.png
-nether_brick.png
-nether_wart_stage_0.png
-nether_wart_stage_1.png
-nether_wart_stage_2.png
-netherrack.png
-noteblock.png
-obsidian.png
-piston_bottom.png
-piston_inner.png
-piston_side.png
-piston_top_normal.png
-piston_top_sticky.png
-planks_acacia.png
-planks_big_oak.png
-planks_birch.png
-planks_jungle.png
-planks_oak.png
-planks_spruce.png
-portal.png
-potatoes_stage_0.png
-potatoes_stage_1.png
-potatoes_stage_2.png
-potatoes_stage_3.png
-prismarine_bricks.png
-prismarine_dark.png
-prismarine_rough.png
-pumpkin_face_off.png
-pumpkin_face_on.png
-pumpkin_side.png
-pumpkin_stem_connected.png
-pumpkin_stem_disconnected.png
-pumpkin_top.png
-quartz_block_bottom.png
-quartz_block_chiseled.png
-quartz_block_chiseled_top.png
-quartz_block_lines.png
-quartz_block_lines_top.png
-quartz_block_side.png
-quartz_block_top.png
-quartz_ore.png
-rail_activator.png
-rail_activator_powered.png
-rail_detector.png
-rail_detector_powered.png
-rail_golden.png
-rail_golden_powered.png
-rail_normal.png
-rail_normal_turned.png
-red_sand.png
-red_sandstone_bottom.png
-red_sandstone_carved.png
-red_sandstone_normal.png
-red_sandstone_smooth.png
-red_sandstone_top.png
-redstone_block.png
-redstone_lamp_off.png
-redstone_lamp_on.png
-redstone_ore.png
-sand.png
-sandstone_bottom.png
-sandstone_carved.png
-sandstone_normal.png
-sandstone_smooth.png
-sandstone_top.png
-slime.png
-snow.png
-soul_sand.png
-sponge.png
-sponge_wet.png
-stone.png
-stone_andesite.png
-stone_andesite_smooth.png
-stone_diorite.png
-stone_diorite_smooth.png
-stone_granite.png
-stone_granite_smooth.png
-stone_slab_side.png
-stone_slab_top.png
-stonebrick.png
-stonebrick_carved.png
-stonebrick_cracked.png
-stonebrick_mossy.png
-tallgrass.png
-tnt_bottom.png
-tnt_side.png
-tnt_top.png
-torch_on.png
-trapdoor.png
-trip_wire.png
-trip_wire_source.png
-vine.png
-waterlily.png
-web.png
-wheat_stage_0.png
-wheat_stage_1.png
-wheat_stage_2.png
-wheat_stage_3.png
-wheat_stage_4.png
-wheat_stage_5.png
-wheat_stage_6.png
-wheat_stage_7.png
-wool_colored_black.png
-wool_colored_blue.png
-wool_colored_brown.png
-wool_colored_cyan.png
-wool_colored_gray.png
-wool_colored_green.png
-wool_colored_light_blue.png
-wool_colored_lime.png
-wool_colored_magenta.png
-wool_colored_orange.png
-wool_colored_pink.png
-wool_colored_purple.png
-wool_colored_red.png
-wool_colored_silver.png
-wool_colored_white.png
-wool_colored_yellow.png
+Textures can be retrieved from the TextureAtlas using the following identifiers:
 
-The packed textures can be found in core/assets, find the right texture via atlas.findRegion.
-A blocktype can have 3 textures - top, bottom and side (example: grass).
+* bedrock
+* bookshelf
+* brick
+* cactus_bottom
+* cactus_side
+* cactus_top
+* clay
+* coal_block
+* coal_ore
+* coarse_dirt
+* cobblestone
+* cobblestone_mossy
+* crafting_table_front
+* crafting_table_side
+* crafting_table_top
+* diamond_block
+* diamond_ore
+* dirt
+* dirt_podzol_side
+* dirt_podzol_top
+* door_acacia_lower
+* door_acacia_upper
+* door_birch_lower
+* door_birch_upper
+* door_dark_oak_lower
+* door_dark_oak_upper
+* door_iron_lower
+* door_iron_upper
+* door_jungle_lower
+* door_jungle_upper
+* door_spruce_lower
+* door_spruce_upper
+* door_wood_lower
+* door_wood_upper
+* emerald_block
+* emerald_ore
+* enchanting_table_bottom
+* enchanting_table_side
+* enchanting_table_top
+* end_stone
+* farmland_dry
+* farmland_wet
+* furnace_front_off
+* furnace_front_on
+* furnace_side
+* furnace_top
+* glass
+* glass_black
+* glass_blue
+* glass_brown
+* glass_cyan
+* glass_gray
+* glass_green
+* glass_light_blue
+* glass_lime
+* glass_magenta
+* glass_orange
+* glass_pink
+* glass_purple
+* glass_red
+* glass_silver
+* glass_white
+* glass_yellow
+* glowstone
+* gold_block
+* gold_ore
+* grass_side
+* grass_side_overlay
+* grass_side_snowed
+* grass_top
+* gravel
+* hardened_clay
+* hardened_clay_stained_black
+* hardened_clay_stained_blue
+* hardened_clay_stained_brown
+* hardened_clay_stained_cyan
+* hardened_clay_stained_gray
+* hardened_clay_stained_green
+* hardened_clay_stained_light_blue
+* hardened_clay_stained_lime
+* hardened_clay_stained_magenta
+* hardened_clay_stained_orange
+* hardened_clay_stained_pink
+* hardened_clay_stained_purple
+* hardened_clay_stained_red
+* hardened_clay_stained_silver
+* hardened_clay_stained_white
+* hardened_clay_stained_yellow
+* hay_block_side
+* hay_block_top
+* hopper_inside
+* hopper_outside
+* hopper_top
+* ice
+* ice_packed
+* iron_block
+* iron_ore
+* iron_trapdoor
+* ladder
+* lapis_block
+* lapis_ore
+* leaves_acacia
+* leaves_big_oak
+* leaves_birch
+* leaves_jungle
+* leaves_oak
+* leaves_spruce
+* log_acacia
+* log_acacia_top
+* log_big_oak
+* log_big_oak_top
+* log_birch
+* log_birch_top
+* log_jungle
+* log_jungle_top
+* log_oak
+* log_oak_top
+* log_spruce
+* log_spruce_top
+* melon_side
+* melon_stem_connected
+* melon_stem_disconnected
+* melon_top
+* mob_spawner
+* mushroom_block_inside
+* mushroom_block_skin_brown
+* mushroom_block_skin_red
+* mushroom_block_skin_stem
+* mushroom_brown
+* mushroom_red
+* mycelium_side
+* mycelium_top
+* nether_brick
+* nether_wart_stage_0
+* nether_wart_stage_1
+* nether_wart_stage_2
+* netherrack
+* noteblock
+* obsidian
+* piston_bottom
+* piston_inner
+* piston_side
+* piston_top_normal
+* piston_top_sticky
+* planks_acacia
+* planks_big_oak
+* planks_birch
+* planks_jungle
+* planks_oak
+* planks_spruce
+* portal
+* potatoes_stage_0
+* potatoes_stage_1
+* potatoes_stage_2
+* potatoes_stage_3
+* prismarine_bricks
+* prismarine_dark
+* prismarine_rough
+* pumpkin_face_off
+* pumpkin_face_on
+* pumpkin_side
+* pumpkin_stem_connected
+* pumpkin_stem_disconnected
+* pumpkin_top
+* quartz_block_bottom
+* quartz_block_chiseled
+* quartz_block_chiseled_top
+* quartz_block_lines
+* quartz_block_lines_top
+* quartz_block_side
+* quartz_block_top
+* quartz_ore
+* rail_activator
+* rail_activator_powered
+* rail_detector
+* rail_detector_powered
+* rail_golden
+* rail_golden_powered
+* rail_normal
+* rail_normal_turned
+* red_sand
+* red_sandstone_bottom
+* red_sandstone_carved
+* red_sandstone_normal
+* red_sandstone_smooth
+* red_sandstone_top
+* redstone_block
+* redstone_lamp_off
+* redstone_lamp_on
+* redstone_ore
+* sand
+* sandstone_bottom
+* sandstone_carved
+* sandstone_normal
+* sandstone_smooth
+* sandstone_top
+* slime
+* snow
+* soul_sand
+* sponge
+* sponge_wet
+* stone
+* stone_andesite
+* stone_andesite_smooth
+* stone_diorite
+* stone_diorite_smooth
+* stone_granite
+* stone_granite_smooth
+* stone_slab_side
+* stone_slab_top
+* stonebrick
+* stonebrick_carved
+* stonebrick_cracked
+* stonebrick_mossy
+* tallgrass
+* tnt_bottom
+* tnt_side
+* tnt_top
+* torch_on
+* trapdoor
+* trip_wire
+* trip_wire_source
+* vine
+* waterlily
+* web
+* wheat_stage_0
+* wheat_stage_1
+* wheat_stage_2
+* wheat_stage_3
+* wheat_stage_4
+* wheat_stage_5
+* wheat_stage_6
+* wheat_stage_7
+* wool_colored_black
+* wool_colored_blue
+* wool_colored_brown
+* wool_colored_cyan
+* wool_colored_gray
+* wool_colored_green
+* wool_colored_light_blue
+* wool_colored_lime
+* wool_colored_magenta
+* wool_colored_orange
+* wool_colored_pink
+* wool_colored_purple
+* wool_colored_red
+* wool_colored_silver
+* wool_colored_white
+* wool_colored_yellow
