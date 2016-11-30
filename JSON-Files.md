@@ -7,11 +7,13 @@ Meant to be modified manually.
 {
 	"receipts": [{
 		"ingredients": {
-			"stoneblock": {
+			"1": {
+				"typeID": "woodblock",
 				"pos": [0, 0],
 				"amount": 1
 			},
-			"woodblock": {
+			"2": {
+				"typeID": "stoneblock",
 				"pos": [1, 0],
 				"amount": 1
 			}
