@@ -1,4 +1,5 @@
 The packed textures can be found in `Blockhalde-core/assets`, find the right texture via `atlas.findRegion("identifier")`.
+
 A blocktype can have 3 textures – top, bottom and side (example: grass). The `BlockType` enumeration defines the textures to use along with some essential block properties such as the sturdiness of the material.
 
 Textures can be retrieved from the TextureAtlas using the following identifiers:
