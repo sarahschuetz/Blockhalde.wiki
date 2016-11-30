@@ -43,8 +43,7 @@ Meant to be modified manually.
 ```json
 {
 	"itemtypes" : {
-		"type" : {
-			"typeID": "stoneblock",
+		"stoneblock" : {
 			"category": "block",
 			"name": "Stone Block",
 			"maxStackHeight": 64,
@@ -52,8 +51,7 @@ Meant to be modified manually.
 			"image": "items/stoneblock.png"
 		},
 
-		"type" : {
-			"typeID": "woodblock",
+		"woodblock" : {
 			"name": "Wood Block",
 			"category": "block",
 			"maxStackHeight": 64,
@@ -61,8 +59,7 @@ Meant to be modified manually.
 			"image": "items/woodblock.png"
 		},
 
-		"type" : {
-			"typeID": "lasergun",
+		"lasergun" : {
 			"name": "Laser Gun",
 			"category": "tool",
 			"maxStackHeight": 1,
