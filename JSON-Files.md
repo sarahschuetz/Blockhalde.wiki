@@ -47,7 +47,8 @@ Meant to be modified manually.
 			"typeID": "stoneblock",
 			"category": "block",
 			"name": "Stone Block",
-			"maxStackHeight":64,
+			"maxStackHeight": 64,
+			"hasWear": false,
 			"image": "items/stoneblock.png",
 		},
 
@@ -55,7 +56,8 @@ Meant to be modified manually.
 			"typeID": "woodblock",
 			"name": "Wood Block",
 			"category": "block",
-			"maxStackHeight":64,
+			"maxStackHeight": 64,
+			"hasWear": false,
 			"image": "items/woodblock.png",
 		},
 
@@ -63,7 +65,8 @@ Meant to be modified manually.
 			"typeID": "lasergun",
 			"name": "Laser Gun",
 			"category": "tool",
-			"maxStackHeight":64,
+			"maxStackHeight": 1,
+			"hasWear": true,
 			"image": "items/lasergun.png",
 		}
 	}
@@ -81,7 +84,12 @@ Only meant to be created programmatically for saving and loading.
 			"item" : {
 				"pos" : [1,2],
 				"typeID" : "woodblock",
-				"amount" : 2
+				"stackHeight" : 3
+			},
+			"item" : {
+				"pos" : [0,3],
+				"typeID" : "lasergun",
+				"wear": 1.0,
 			}
 		}
 	}
