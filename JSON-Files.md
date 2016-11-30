@@ -76,19 +76,16 @@ Only meant to be created programmatically for saving and loading.
 
 ```json
 {
-	"inventory" : {
-		"items" : {
-			"item" : {
-				"pos" : [1,2],
-				"typeID" : "woodblock",
-				"stackHeight" : 3
-			},
-			"item" : {
-				"pos" : [0,3],
-				"typeID" : "lasergun",
-				"wear": 1.0,
-			}
-		}
+	"inventory": {
+		"items": [{
+			"pos": [1, 2],
+			"typeID": "woodblock",
+			"stackHeight": 3
+		}, {
+			"pos": [0, 3],
+			"typeID": "lasergun",
+			"wear": 1.0
+		}]
 	}
 }
 ```
