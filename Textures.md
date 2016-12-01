@@ -1,6 +1,15 @@
-The packed textures can be found in `Blockhalde-core/assets`, find the right texture via `atlas.findRegion("identifier")`.
+The packed textures can be found in `Blockhalde-core/assets`, find the right texture via `atlas.findRegion("identifier")`. Note that accessing UV coordinates from a region is a little weird:
+
+    uvBottomLeft.set(region.getU(), region.getV2());
+    uvTopRight.set(region.getU2(), region.getV());
+
+The methods are undocumented in libgdx 🙃
+
+# Block textures
 
 A blocktype can have 3 textures – top, bottom and side (example: grass). The `BlockType` enumeration defines the textures to use along with some essential block properties such as the sturdiness of the material.
+
+The block textures reside in the atlas at `Blockhalde-core/assets/textures/pack.atlas`. The texture you need to bind is `Blockhalde-core/assets/textures/pack.png`.
 
 Textures can be retrieved from the TextureAtlas using the following identifiers:
 
